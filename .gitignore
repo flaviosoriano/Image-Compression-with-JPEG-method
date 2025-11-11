@@ -1,3 +1,9 @@
+#Compression results
+compressed_files/
+
+#For testing
+test_images/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -139,7 +145,7 @@ celerybeat.pid
 .envrc
 .venv
 env/
-venv/
+venv*/
 ENV/
 env.bak/
 venv.bak/
